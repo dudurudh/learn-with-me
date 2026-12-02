@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T22:32:08.657Z",
+  "generatedAt": "2026-12-02T06:53:47.204Z",
   "feedsTried": 10,
   "digests": [
+    {
+      "date": "2026-12-02",
+      "stories": [
+        {
+          "title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
+          "link": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom/",
+          "source": "Dezeen",
+          "sourceId": "dezeen",
+          "publishedAt": "2026-12-01T19:00:00.000Z",
+          "summary": "A Scandi-style sofa bed put into production after the original piece went viral is among 11 new products published on our Showroom section. AK Sleeper Sofa by Another Kind Danish company Another Kind's flagship product i",
+          "supplementary": false,
+          "score": 118
+        },
+        {
+          "title": "Dalston's compact Café Ballet is wrapped in mirrors and LED screens",
+          "link": "https://www.dezeen.com/2026/12/01/cafe-ballet-bar-dalston-london-studio-popelo/",
+          "source": "Dezeen",
+          "sourceId": "dezeen",
+          "publishedAt": "2026-12-01T09:00:00.000Z",
+          "summary": "London-based Studio Popelo created a reflective interior for the Café Ballet bar, which is lined with a ballet barre topped with mirrored tables and decorated with a ballet-slipper chandelier. The post Dalston's compact ",
+          "supplementary": false,
+          "score": 118
+        },
+        {
+          "title": "JETBeam’s 7-in-1 EDC flashlight hits 5,500 lumens and charges your phone",
+          "link": "https://www.yankodesign.com/2026/12/01/jetbeams-7-in-1-edc-flashlight-hits-5500-lumens-and-charges-your-phone/?utm_source=rss&utm_medium=rss&utm_campaign=jetbeams-7-in-1-edc-flashlight-hits-5500-lumens-and-charges-your-phone",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-02T02:45:32.000Z",
+          "summary": "JETBeam’s 7-in-1 EDC flashlight hits 5,500 lumens and charges your phone Look at what you carry every day and you’ll notice a pattern. Your phone, keys, and wallet earned their spots because you reach for them...",
+          "supplementary": false,
+          "score": 118
+        },
+        {
+          "title": "10 Best EDC Tools Under $100 for Weekend Adventures",
+          "link": "https://www.yankodesign.com/2026/12/01/10-best-edc-tools-under-100-for-weekend-adventures-2/?utm_source=rss&utm_medium=rss&utm_campaign=10-best-edc-tools-under-100-for-weekend-adventures-2",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-02T00:30:25.000Z",
+          "summary": "10 Best EDC Tools Under $100 for Weekend Adventures The flashlight you want when a tent stake disappears after dark is the one in your pocket, not the lantern hanging over dinner. That’s why...",
+          "supplementary": false,
+          "score": 118
+        },
+        {
+          "title": "MSCHF fits the iconic monobloc chair with swivel wheels at design miami",
+          "link": "https://www.designboom.com/design/mschf-iconic-monobloc-chair-swivel-wheels-design-miami/",
+          "source": "designboom",
+          "sourceId": "designboom",
+          "publishedAt": "2026-12-01T14:49:30.000Z",
+          "summary": "by adding swivel caster wheels, MSCHF redesigns the familiar monobloc chair through the lens of skate culture. The post MSCHF fits the iconic monobloc chair with swivel wheels at design miami appeared first on designboom",
+          "supplementary": false,
+          "score": 109
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "stories": [
@@ -328,61 +383,6 @@
           "sourceId": "yanko",
           "publishedAt": "2026-11-24T15:20:22.000Z",
           "summary": "This DIY Desk Clock Lets You Play Blackjack by Knocking on the Table A desk clock saves you from waking up your phone to check the time and finding three other things that want your attention. Phosphor keeps...",
-          "supplementary": false,
-          "score": 109
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "stories": [
-        {
-          "title": "Forgotten Lampshades Become Playful Chandeliers in This Romanian Designer’s Lighting Collection",
-          "link": "https://www.yankodesign.com/2026/11/22/forgotten-lampshades-become-playful-chandeliers-in-this-romanian-designers-lighting-collection/?utm_source=rss&utm_medium=rss&utm_campaign=forgotten-lampshades-become-playful-chandeliers-in-this-romanian-designers-lighting-collection",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-11-22T23:30:26.000Z",
-          "summary": "Forgotten Lampshades Become Playful Chandeliers in This Romanian Designer’s Lighting Collection There is something undeniably charming about objects that carry traces of the past. Their imperfections, unusual proportions",
-          "supplementary": false,
-          "score": 136
-        },
-        {
-          "title": "Secto’s Smallest Octo Pendant Lamp Brings its Birch Shade to a Table for Two",
-          "link": "https://www.yankodesign.com/2026/11/23/sectos-smallest-octo-pendant-lamp-brings-its-birch-shade-to-a-table-for-two/?utm_source=rss&utm_medium=rss&utm_campaign=sectos-smallest-octo-pendant-lamp-brings-its-birch-shade-to-a-table-for-two",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-11-23T18:20:13.000Z",
-          "summary": "Secto’s Smallest Octo Pendant Lamp Brings its Birch Shade to a Table for Two A pendant lamp can look sensible from the doorway and a little too conspicuous once you sit down to eat. You’re looking up now, and...",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "\"Sacred\" archaeological finds become raw materials for design in Ex Situ exhibition",
-          "link": "https://www.dezeen.com/2026/11/23/archaeology-design-ex-situ-exhibition/",
-          "source": "Dezeen",
-          "sourceId": "dezeen",
-          "publishedAt": "2026-11-23T06:00:00.000Z",
-          "summary": "New objects made from mammoth bone, leather from the middle ages and stumps from a road built under Roman Emperor Hadrian feature in the Ex Situ project, set to be exhibited soon in The Hague. The post \"Sacred\" archaeolo",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "Abdul El-Sayed rebranded ‘Medicare For All’ to get Trump’s attention. It worked",
-          "link": "https://www.fastcompany.com/91647544/abdul-el-sayed-rebranded-medicare-for-all-to-get-trumps-attention-it-worked?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-          "source": "Fast Company",
-          "sourceId": "fastcompany",
-          "publishedAt": "2026-11-23T20:30:43.000Z",
-          "summary": "Democratic Senator-elect Abdul El-Sayed of Michigan campaigned on passing Medicare For All, a universal single-payer national health insurance system. He believes in the initiative so much, he’s even willing to rebrand i",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "A 1992 Batmobile is going to auction, but don’t expect to see it out on the road",
-          "link": "https://www.fastcompany.com/91647447/1992-batmobile-going-auction-dont-expect-see-out-road?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-          "source": "Fast Company",
-          "sourceId": "fastcompany",
-          "publishedAt": "2026-11-23T15:35:08.000Z",
-          "summary": "It was hijacked by the Penguin, careened through Gotham’s streets and lived beneath Wayne Manor. Now it can be yours — if you have a Bruce Wayne-sized bank account. The Batmobile — one of three custom-made versions used ",
           "supplementary": false,
           "score": 109
         }
