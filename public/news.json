@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:56:51.557Z",
+  "generatedAt": "2026-12-05T17:58:10.500Z",
   "feedsTried": 10,
   "digests": [
+    {
+      "date": "2026-12-05",
+      "stories": [
+        {
+          "title": "oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters",
+          "link": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+          "source": "designboom",
+          "sourceId": "designboom",
+          "publishedAt": "2026-12-05T15:45:02.000Z",
+          "summary": "a closer look at the practical sets, visual references, and intricate world-building behind denis villeneuve’s final instalment of the dune trilogy. The post oscar-winning production designer patrice vermette on dune: pa",
+          "supplementary": false,
+          "score": 113
+        },
+        {
+          "title": "natalia triantafylli fuses ceramics with 3D printing to create folkloric objects in miami",
+          "link": "https://www.designboom.com/design/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
+          "source": "designboom",
+          "sourceId": "designboom",
+          "publishedAt": "2026-12-05T00:28:51.000Z",
+          "summary": "the future perfect’s ‘under the libra sun’ fills the century-old interiors of miami's former cuban consulate with botanical ornament. The post natalia triantafylli fuses ceramics with 3D printing to create folkloric obje",
+          "supplementary": false,
+          "score": 95
+        },
+        {
+          "title": "2026 International Industrial Design Expo opens in Changsha - Global Times",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hQkFHalBYS29BeUZMVGlEZkZzZkg3ajJzckFDLXVrZGVBalFCZXZzNXkzVHdoQUdGOEpoaTc5ZDVEUWk2NFBGLWJPTDNWTWpLY0Z3QjBhQ2VZbVJhUGRYNW1R?oc=5",
+          "source": "Google News",
+          "sourceId": "gn-industrial",
+          "publishedAt": "2026-12-05T07:15:00.000Z",
+          "summary": "2026 International Industrial Design Expo opens in Changsha Global Times",
+          "supplementary": true,
+          "score": 91
+        },
+        {
+          "title": "Jonathan Anderson brings it home with a heartfelt Dior show at Dublin’s Trinity College",
+          "link": "https://www.wallpaper.com/fashion-beauty/dior-pre-fall-2027-dublin-trinity-college-jonathan-anderson-review",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-04T18:19:39.000Z",
+          "summary": "An ode to Ireland’s rich history of craft, the County Derry-born designer said that the Pre-Fall 2027 show at the university’s Old Library was an opportunity to bring Dior ‘to the city where my career in fashion began’",
+          "supplementary": false,
+          "score": 90
+        },
+        {
+          "title": "Nine illuminating lighting designs on Dezeen Showroom",
+          "link": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/",
+          "source": "Dezeen",
+          "sourceId": "dezeen",
+          "publishedAt": "2026-12-04T14:00:00.000Z",
+          "summary": "From Christmas tree lights to lamps with removable elements, the following lighting designs have recently been covered on our Showroom section. Dezeen Showroom publishes many different varieties of lighting, including ta",
+          "supplementary": false,
+          "score": 88
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "stories": [
@@ -330,61 +385,6 @@
           "summary": "The Royal Designers for Industry 2026 include Bridget Baines, Durrell Bishop, Harris Elliott, Laura Carlin, Tahra Zafar and Honorary Royal Designer Eelco Hooftman",
           "supplementary": false,
           "score": 118
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "stories": [
-        {
-          "title": "the spectacle of entry: how concept car designers set entire bodies in motion",
-          "link": "https://www.designboom.com/technology/car-open-architecture-automotive-entry-doorless-wedge-experimental-concept/",
-          "source": "designboom",
-          "sourceId": "designboom",
-          "publishedAt": "2026-11-25T21:35:48.000Z",
-          "summary": "In the golden age of experimental concept car design, the many ways a car could open turned the act of entering into a theatrical event. The post the spectacle of entry: how concept car designers set entire bodies in mot",
-          "supplementary": false,
-          "score": 127
-        },
-        {
-          "title": "A Crane-Shaped Desk Lamp Reaches Far Without a Bulky Base",
-          "link": "https://www.yankodesign.com/2026/11/25/a-crane-shaped-desk-lamp-reaches-far-without-a-bulky-base/?utm_source=rss&utm_medium=rss&utm_campaign=a-crane-shaped-desk-lamp-reaches-far-without-a-bulky-base",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-11-25T22:30:57.000Z",
-          "summary": "A Crane-Shaped Desk Lamp Reaches Far Without a Bulky Base The base of the B.O.B table lamp sits to the left of a laptop, but its lights reach over the screen and out toward the...",
-          "supplementary": false,
-          "score": 127
-        },
-        {
-          "title": "Max Lamb and Hugo França let us into their world of tropical hardwood, chainsaws and sawdust",
-          "link": "https://www.wallpaper.com/design-interiors/interior-design/furniture/max-lamb-hugo-franca-collaboration",
-          "source": "Wallpaper*",
-          "sourceId": "wallpaper",
-          "publishedAt": "2026-11-26T08:00:00.000Z",
-          "summary": "What happened when the British designer and the Brazilian furniture maker spent ten days together in Bahia with a pile of discarded wood and no WiFi? As their 39 pieces of furniture go on show in Rio, they tell us of the",
-          "supplementary": false,
-          "score": 127
-        },
-        {
-          "title": "concrete block, lime-washed brick, and color-blocked zones organize movebon boutique training studio",
-          "link": "https://www.designboom.com/architecture/concrete-block-lime-washed-brick-color-blocked-zones-movebon-boutique-training-studio-jotajotamas/",
-          "source": "designboom",
-          "sourceId": "designboom",
-          "publishedAt": "2026-11-26T16:55:16.000Z",
-          "summary": "designed by jotajota+, movebon is a 126-sqm boutique training studio organized around an elliptical tubular lighting fixture, a concrete block focal wall, color-blocked zones, and custom galvanized steel and timber stora",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "Jabez Bartlett channels “brutalist-folk” spirit for debut furniture collection",
-          "link": "https://www.dezeen.com/2026/11/26/jabez-bartlett-channels-brutalist-folk-spirit-for-debut-furniture-collection/",
-          "source": "Dezeen",
-          "sourceId": "dezeen",
-          "publishedAt": "2026-11-26T06:00:00.000Z",
-          "summary": "The London maker of Milan design week's much-discussed inflatable coffee table has unveiled his debut furniture collection, which includes veiny wax chairs and a rug adorned with cattle tags. Jabez Bartlett is a British ",
-          "supplementary": false,
-          "score": 113
         }
       ]
     }
