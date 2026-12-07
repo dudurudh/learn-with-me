@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:52:03.983Z",
+  "generatedAt": "2026-12-07T22:51:24.302Z",
   "feedsTried": 10,
   "digests": [
+    {
+      "date": "2026-12-07",
+      "stories": [
+        {
+          "title": "Inside Loro Piana’s serene new knitwear factory in Piedmont, Italy",
+          "link": "https://www.wallpaper.com/fashion-beauty/loro-piana-knitwear-factory-piedmont-italt",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-07T13:54:45.000Z",
+          "summary": "Loro Piana’s state-of-the-art knitwear factory in Ghemme, Piedmont makes light work of uniting the entire production cycle under one roof. For Wallpaper’s January 2027 issue, India Birgitta Jarvis takes a trip",
+          "supplementary": false,
+          "score": 113
+        },
+        {
+          "title": "A Coat Rack That Makes Room Without Adding More Hooks",
+          "link": "https://www.yankodesign.com/2026/12/07/a-coat-rack-that-makes-room-without-adding-more-hooks/?utm_source=rss&utm_medium=rss&utm_campaign=a-coat-rack-that-makes-room-without-adding-more-hooks",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-07T22:30:03.000Z",
+          "summary": "A Coat Rack That Makes Room Without Adding More Hooks A long coat can take up two spots on a coat rack without ever touching the second hook. It hangs over the scarf below, and...",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "Your childhood Hot Wheels just became a $250 chronograph",
+          "link": "https://www.yankodesign.com/2026/12/07/your-childhood-hot-wheels-just-became-a-250-chronograph/?utm_source=rss&utm_medium=rss&utm_campaign=your-childhood-hot-wheels-just-became-a-250-chronograph",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-07T20:20:50.000Z",
+          "summary": "Your childhood Hot Wheels just became a $250 chronograph In 1968, Mattel painted its first 16 Hot Wheels cars in Spectraflame, a candy-metallic finish that made a two-inch toy look fresh out of a...",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "We check into Le Graal Cortina, where the Alps get a Roman twist",
+          "link": "https://www.wallpaper.com/travel/hotels/le-graal-cortina-review",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-07T17:55:28.000Z",
+          "summary": "Cortina has a new address for the Alpine in-crowd. Step inside Le Graal, where Achille Salvagni swaps chalet clichés for a riot of rich materials, playful details and Roman glamour",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "Why Ralph Lauren thinks of itself as a film studio, not a fashion company",
+          "link": "https://www.fastcompany.com/91653700/why-ralph-lauren-thinks-of-itself-as-a-film-studio-not-a-fashion-company?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "Fast Company",
+          "sourceId": "fastcompany",
+          "publishedAt": "2026-12-07T15:30:16.000Z",
+          "summary": "Ralph Lauren isn’t really a fashion company. At least, that’s what David Lauren says. As chief branding and innovation officer, vice chair, and son of founder Ralph Lauren, David runs the brand like a film studio, with s",
+          "supplementary": false,
+          "score": 104
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "stories": [
@@ -330,61 +385,6 @@
           "summary": "Behind the scenes with Vision Factory’s Sam Tozer on the creative direction for the buzziest tour of 2027",
           "supplementary": false,
           "score": 118
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "stories": [
-        {
-          "title": "This Dehumidifier Concept Keeps Its Carry Handle Flush Until You Need It",
-          "link": "https://www.yankodesign.com/2026/11/28/this-dehumidifier-concept-keeps-its-carry-handle-flush-until-you-need-it/?utm_source=rss&utm_medium=rss&utm_campaign=this-dehumidifier-concept-keeps-its-carry-handle-flush-until-you-need-it",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-11-28T23:30:49.000Z",
-          "summary": "This Dehumidifier Concept Keeps Its Carry Handle Flush Until You Need It A dehumidifier can spend a rainy week beside the laundry rack and the next one in the living room, where its big handle and plastic...",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "Discover Christopher Dresser, Britain's first industrial designer",
-          "link": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide",
-          "source": "Wallpaper*",
-          "sourceId": "wallpaper",
-          "publishedAt": "2026-11-29T10:00:00.000Z",
-          "summary": "Christopher Dresser was not ‘one style fits all’: a pioneering modernist, a Victorian ornamentalist and the country's first industrial designer. Find out more in our profile",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "Huawei’s new business tablet is thinner than an iPad Air and Packs a 10,100mAh battery",
-          "link": "https://www.yankodesign.com/2026/11/29/huaweis-new-business-tablet-is-thinner-than-an-ipad-air-and-packs-a-10100mah-battery/?utm_source=rss&utm_medium=rss&utm_campaign=huaweis-new-business-tablet-is-thinner-than-an-ipad-air-and-packs-a-10100mah-battery",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-11-29T16:20:12.000Z",
-          "summary": "Huawei’s new business tablet is thinner than an iPad Air and Packs a 10,100mAh battery Business tablets have a reputation, and it involves rubber bumpers, thick bezels, and zero personality. Panasonic’s Toughbook and Sam",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
-          "link": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
-          "source": "Dezeen",
-          "sourceId": "dezeen",
-          "publishedAt": "2026-11-29T11:00:00.000Z",
-          "summary": "Local studio Slangen + Koenis Architects has completed the National Swimming Centre De Tongelreep in the Netherlands, cloaking the building in over 30,000 recycled plastic shingles designed by materials start-up Pretty P",
-          "supplementary": false,
-          "score": 108
-        },
-        {
-          "title": "Banbury firm's portable urinal wins two European design awards - Oxford Mail",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVZDTmM5c0FObXIxTWcwenlfR3BzandaTTRRLTh4NGw4M01scVA1OWVCVE1oUThBTHpKV2tzZFU3N1JqOE9zc2ZUYlRvR0xobmR1SWZLcnZod0UxRnl5YlJVek9DeXlNdG1uSTE1MkxIOXFtN2hKRWZORkpoSGhOR0JJNUUwa2k4SHpQQzBRSzNsTnJqYi1JVnlmMUw?oc=5",
-          "source": "Google News",
-          "sourceId": "gn-award",
-          "publishedAt": "2026-11-29T12:00:00.000Z",
-          "summary": "Banbury firm's portable urinal wins two European design awards Oxford Mail",
-          "supplementary": true,
-          "score": 91
         }
       ]
     }
