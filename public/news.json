@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T15:45:39.452Z",
+  "generatedAt": "2026-12-20T15:14:45.838Z",
   "feedsTried": 10,
   "digests": [
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "title": "Newkid's Toronto office features a 24-foot-long table",
+          "link": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+          "source": "Dezeen",
+          "sourceId": "dezeen",
+          "publishedAt": "2026-12-19T16:00:00.000Z",
+          "summary": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney. The post Newkid's Toronto office features a 24-foot-l",
+          "supplementary": false,
+          "score": 113
+        },
+        {
+          "title": "5 Desk Tools for People Who Sketch by Hand",
+          "link": "https://www.yankodesign.com/2026/12/19/5-desk-tools-for-people-who-sketch-by-hand/?utm_source=rss&utm_medium=rss&utm_campaign=5-desk-tools-for-people-who-sketch-by-hand",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-19T23:30:33.000Z",
+          "summary": "5 Desk Tools for People Who Sketch by Hand A chair can start as a crooked rectangle with four lines under it. A lamp might be nothing more than a circle and an argument...",
+          "supplementary": false,
+          "score": 113
+        },
+        {
+          "title": "Tabletop Rotisserie Brings Campfire Roasting Without the Big Fire",
+          "link": "https://www.yankodesign.com/2026/12/19/tabletop-rotisserie-brings-campfire-roasting-without-the-big-fire/?utm_source=rss&utm_medium=rss&utm_campaign=tabletop-rotisserie-brings-campfire-roasting-without-the-big-fire",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-19T21:45:57.000Z",
+          "summary": "Tabletop Rotisserie Brings Campfire Roasting Without the Big Fire A roast turning over a fire has a way of making dinner look like an event. The trouble is that the equipment often seems to...",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "One to watch: Athanasius Johnson mixes traditional Yoruba concepts and extended reality tech",
+          "link": "https://www.wallpaper.com/design-interiors/athanasius-johnson-wallpaper-future-icons-2027",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-20T10:00:00.000Z",
+          "summary": "One of our emerging designers to watch in 2027, Lagos designer Athanasius Johnson's elegant creations celebrate collaboration and togetherness",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "Year in review: the top ten cars of 2026, chosen by transport editor Jonathan Bell",
+          "link": "https://www.wallpaper.com/transportation/the-year-in-review-the-top-ten-cars-of-2026-chosen-by-transport-editor-jonathan-bell",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-20T10:00:00.000Z",
+          "summary": "We’ve whittled down a shortlist of ten excellent cars from the many, many machines sampled by the Wallpaper* team across 2026",
+          "supplementary": false,
+          "score": 109
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "stories": [
@@ -328,61 +383,6 @@
           "sourceId": "yanko",
           "publishedAt": "2026-12-11T22:30:42.000Z",
           "summary": "This Desk Lamp Concept Uses an iPhone as Its Lamp Head A phone on a charger can be a little too easy to check, especially when you’ve opened a notebook precisely to get away from the...",
-          "supplementary": false,
-          "score": 109
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "stories": [
-        {
-          "title": "maserati’s tridente concept car pairs gull-wing doors with an analog-inspired cockpit",
-          "link": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/",
-          "source": "designboom",
-          "sourceId": "designboom",
-          "publishedAt": "2026-12-10T21:35:43.000Z",
-          "summary": "maserati's color-shifting tridente concept car debuts with a four-seat leather interior and technology that reveals itself on demand. The post maserati’s tridente concept car pairs gull-wing doors with an analog-inspired",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "Snow Peak’s first inflatable ground tent is a 17-foot living room that stands up in five minutes",
-          "link": "https://www.yankodesign.com/2026/12/10/snow-peaks-first-inflatable-ground-tent-is-a-17-foot-living-room-that-stands-up-in-five-minutes/?utm_source=rss&utm_medium=rss&utm_campaign=snow-peaks-first-inflatable-ground-tent-is-a-17-foot-living-room-that-stands-up-in-five-minutes",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-12-10T20:20:31.000Z",
-          "summary": "Snow Peak’s first inflatable ground tent is a 17-foot living room that stands up in five minutes I admire Snow Peak’s giant shelters the way I admire grand pianos. They’re beautiful, clearly built by people who care, and",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "zyva studio makes bad weather look good inside a boutique inspired by cloudy skies",
-          "link": "https://www.designboom.com/architecture/zyva-studio-flotte-rainwear-store-bordeaux-france/",
-          "source": "designboom",
-          "sourceId": "designboom",
-          "publishedAt": "2026-12-10T11:36:59.000Z",
-          "summary": "grey granite, curved oak surfaces, and a monochromatic blue fitting room translate the changing conditions of a cloudy afternoon into a 30-square-meter interior. The post zyva studio makes bad weather look good inside a ",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "Designers Finally Admit: These 5 Gifts Beat Every Fancy Pen Set",
-          "link": "https://www.yankodesign.com/2026/12/10/designers-finally-admit-these-5-gifts-beat-every-fancy-pen-set/?utm_source=rss&utm_medium=rss&utm_campaign=designers-finally-admit-these-5-gifts-beat-every-fancy-pen-set",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-12-11T00:30:06.000Z",
-          "summary": "Designers Finally Admit: These 5 Gifts Beat Every Fancy Pen Set A fancy pen set looks good the moment you open the box. I’d rather give something that makes the person stop halfway through opening it...",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "This college is completely redesigning the campus archetype",
-          "link": "https://www.fastcompany.com/91654419/this-college-is-completely-redesigning-the-campus-archetype?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-          "source": "Fast Company",
-          "sourceId": "fastcompany",
-          "publishedAt": "2026-12-10T13:00:00.000Z",
-          "summary": "Think of a typical college campus, and you might picture something like North Carolina’s Catawba College and its manicured lawns stretching between buildings and spliced by sidewalk paths. But the college is now rolling ",
           "supplementary": false,
           "score": 109
         }
