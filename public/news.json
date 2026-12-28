@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:09:49.696Z",
+  "generatedAt": "2026-12-28T20:00:10.909Z",
   "feedsTried": 10,
   "digests": [
+    {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "title": "The design studio transforming discarded marble into objects of sculptural beauty",
+          "link": "https://www.wallpaper.com/design-interiors/studio-raw-material-emerging-designer-profile",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-28T06:00:00.000Z",
+          "summary": "One of our emerging designers to watch in 2027, Studio Raw Material is a rural research and design practice based in the desert plains of Rajasthan, India",
+          "supplementary": false,
+          "score": 127
+        },
+        {
+          "title": "The Beauty of Concrete: Taiwanese Designers 22STUDIO elevate an industrial material",
+          "link": "https://www.wallpaper.com/tech/the-beauty-of-concrete-taiwanese-designers-22studio-elevate-an-industrial-material",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2026-12-28T09:00:00.000Z",
+          "summary": "In Taipei, 22STUDIO are transforming concrete into timepieces, pens and trophies, turning an everyday construction material into highly coveted items. Now they’re launching a speaker",
+          "supplementary": false,
+          "score": 118
+        },
+        {
+          "title": "5 Clever Japanese Stationery Designs to Try in 2027",
+          "link": "https://www.yankodesign.com/2026/12/28/5-clever-japanese-stationery-designs-to-try-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=5-clever-japanese-stationery-designs-to-try-in-2027",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-28T12:40:49.000Z",
+          "summary": "5 Clever Japanese Stationery Designs to Try in 2027 The first piece of tape is the one that takes the longest. You turn the roll over, look for a line in the light, and...",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "This 9-in-1 Wireless Charging Hub Also Backs Your Phone’s Storage Onto Blu-Ray Discs",
+          "link": "https://www.yankodesign.com/2026/12/27/this-9-in-1-wireless-charging-hub-also-backs-your-phones-storage-onto-blu-ray-discs/?utm_source=rss&utm_medium=rss&utm_campaign=this-9-in-1-wireless-charging-hub-also-backs-your-phones-storage-onto-blu-ray-discs",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2026-12-28T02:45:00.000Z",
+          "summary": "This 9-in-1 Wireless Charging Hub Also Backs Your Phone’s Storage Onto Blu-Ray Discs They got us comfortable with the cloud by making storage feel unlimited. Then the free tiers filled up, the terms changed, and suddenly",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+          "link": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+          "source": "Dezeen",
+          "sourceId": "dezeen",
+          "publishedAt": "2026-12-28T06:00:00.000Z",
+          "summary": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. The post Heirloom designs Ardan as a w",
+          "supplementary": false,
+          "score": 95
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "stories": [
@@ -328,61 +383,6 @@
           "sourceId": "wallpaper",
           "publishedAt": "2026-12-21T08:00:00.000Z",
           "summary": "Our style editors and contributors select their fashion highlights of 2026, and tell us what they’re excited for in the 12 months to come – from Dario Vitale’s Armani debut to the comeback of the military jacket",
-          "supplementary": false,
-          "score": 109
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "stories": [
-        {
-          "title": "Newkid's Toronto office features a 24-foot-long table",
-          "link": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
-          "source": "Dezeen",
-          "sourceId": "dezeen",
-          "publishedAt": "2026-12-19T16:00:00.000Z",
-          "summary": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney. The post Newkid's Toronto office features a 24-foot-l",
-          "supplementary": false,
-          "score": 113
-        },
-        {
-          "title": "5 Desk Tools for People Who Sketch by Hand",
-          "link": "https://www.yankodesign.com/2026/12/19/5-desk-tools-for-people-who-sketch-by-hand/?utm_source=rss&utm_medium=rss&utm_campaign=5-desk-tools-for-people-who-sketch-by-hand",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-12-19T23:30:33.000Z",
-          "summary": "5 Desk Tools for People Who Sketch by Hand A chair can start as a crooked rectangle with four lines under it. A lamp might be nothing more than a circle and an argument...",
-          "supplementary": false,
-          "score": 113
-        },
-        {
-          "title": "Tabletop Rotisserie Brings Campfire Roasting Without the Big Fire",
-          "link": "https://www.yankodesign.com/2026/12/19/tabletop-rotisserie-brings-campfire-roasting-without-the-big-fire/?utm_source=rss&utm_medium=rss&utm_campaign=tabletop-rotisserie-brings-campfire-roasting-without-the-big-fire",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-12-19T21:45:57.000Z",
-          "summary": "Tabletop Rotisserie Brings Campfire Roasting Without the Big Fire A roast turning over a fire has a way of making dinner look like an event. The trouble is that the equipment often seems to...",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "One to watch: Athanasius Johnson mixes traditional Yoruba concepts and extended reality tech",
-          "link": "https://www.wallpaper.com/design-interiors/athanasius-johnson-wallpaper-future-icons-2027",
-          "source": "Wallpaper*",
-          "sourceId": "wallpaper",
-          "publishedAt": "2026-12-20T10:00:00.000Z",
-          "summary": "One of our emerging designers to watch in 2027, Lagos designer Athanasius Johnson's elegant creations celebrate collaboration and togetherness",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "Year in review: the top ten cars of 2026, chosen by transport editor Jonathan Bell",
-          "link": "https://www.wallpaper.com/transportation/the-year-in-review-the-top-ten-cars-of-2026-chosen-by-transport-editor-jonathan-bell",
-          "source": "Wallpaper*",
-          "sourceId": "wallpaper",
-          "publishedAt": "2026-12-20T10:00:00.000Z",
-          "summary": "We’ve whittled down a shortlist of ten excellent cars from the many, many machines sampled by the Wallpaper* team across 2026",
           "supplementary": false,
           "score": 109
         }
