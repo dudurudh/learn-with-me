@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T16:59:43.998Z",
+  "generatedAt": "2027-01-02T16:16:06.574Z",
   "feedsTried": 10,
   "digests": [
+    {
+      "date": "2027-01-02",
+      "stories": [
+        {
+          "title": "Your car seat is smarter than your office chair, and LiberNovo’s Holiday Sale wants to fix that",
+          "link": "https://www.yankodesign.com/2027/01/01/your-car-seat-is-smarter-than-your-office-chair-and-libernovos-holiday-sale-wants-to-fix-that/?utm_source=rss&utm_medium=rss&utm_campaign=your-car-seat-is-smarter-than-your-office-chair-and-libernovos-holiday-sale-wants-to-fix-that",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2027-01-02T02:45:13.000Z",
+          "summary": "Your car seat is smarter than your office chair, and LiberNovo’s Holiday Sale wants to fix that Here’s a slightly embarrassing thought. The seat in a midrange sedan has powered lumbar adjustment, ventilation fans, and a ",
+          "supplementary": false,
+          "score": 113
+        },
+        {
+          "title": "Discarded Oyster Shells Become Design Objects Without Going to Waste",
+          "link": "https://www.yankodesign.com/2027/01/01/discarded-oyster-shells-become-design-objects-without-going-to-waste/?utm_source=rss&utm_medium=rss&utm_campaign=discarded-oyster-shells-become-design-objects-without-going-to-waste",
+          "source": "Yanko Design",
+          "sourceId": "yanko",
+          "publishedAt": "2027-01-01T21:45:26.000Z",
+          "summary": "Discarded Oyster Shells Become Design Objects Without Going to Waste An oyster tray made from oyster shells has a pleasing sort of logic. The shell has already done its job once, holding its contents until...",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "Release your font rage with our new game, Fontsmasher",
+          "link": "https://www.fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+          "source": "Fast Company",
+          "sourceId": "fastcompany",
+          "publishedAt": "2027-01-02T12:00:00.000Z",
+          "summary": "Pixelated lightning is shooting from the blood-red December sky. My character’s 8-bit eyes are bloodshot; he’s wearing green Hulk hands. The rain is coming down in sheets and the fonts are falling too fast and I don’t kn",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "These are the 12 emerging designers we are excited to follow into 2027",
+          "link": "https://www.wallpaper.com/design-interiors/emerging-designers-2027",
+          "source": "Wallpaper*",
+          "sourceId": "wallpaper",
+          "publishedAt": "2027-01-02T06:00:00.000Z",
+          "summary": "Meet the global practices setting the benchmark for a new generation of creatives and makers",
+          "supplementary": false,
+          "score": 109
+        },
+        {
+          "title": "Melt restaurant is a blend of American diner and Parisian brasserie",
+          "link": "https://www.dezeen.com/2027/01/02/melt-restaurant-atelier-ha-paris/",
+          "source": "Dezeen",
+          "sourceId": "dezeen",
+          "publishedAt": "2027-01-02T06:00:00.000Z",
+          "summary": "Design studio Atelier HA placed motifs from American diners alongside quintessential features of a Parisian brasserie to form the interior of this barbecue restaurant in the French capital. The post Melt restaurant is a ",
+          "supplementary": false,
+          "score": 95
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "stories": [
@@ -328,61 +383,6 @@
           "sourceId": "dezeen",
           "publishedAt": "2026-12-24T11:00:00.000Z",
           "summary": "More than 2,000 solar panels are layered across the exterior of Sun Rock, a self-sustaining office and maintenance building that Dutch studio MVRDV has completed in Taichung, Taiwan. The post MVRDV \"pushes the boundaries",
-          "supplementary": false,
-          "score": 109
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "stories": [
-        {
-          "title": "3-in-1 Scissors Open Packages and Cut Cardboard Without Switching Tools",
-          "link": "https://www.yankodesign.com/2026/12/23/3-in-1-scissors-open-packages-and-cut-cardboard-without-switching-tools/?utm_source=rss&utm_medium=rss&utm_campaign=3-in-1-scissors-open-packages-and-cut-cardboard-without-switching-tools",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-12-23T09:15:31.000Z",
-          "summary": "3-in-1 Scissors Open Packages and Cut Cardboard Without Switching Tools Whenever I receive a package that has a lot of cardboard packaging included, opening it and disposing of it takes an entire process. Oftentimes it..",
-          "supplementary": false,
-          "score": 127
-        },
-        {
-          "title": "adidas Futurecool’s 3D-Printed Sneaker Puts Airflow on Display",
-          "link": "https://www.yankodesign.com/2026/12/22/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/?utm_source=rss&utm_medium=rss&utm_campaign=adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display",
-          "source": "Yanko Design",
-          "sourceId": "yanko",
-          "publishedAt": "2026-12-22T17:20:40.000Z",
-          "summary": "adidas Futurecool’s 3D-Printed Sneaker Puts Airflow on Display Even the most comfortable sneakers can still be uneasy on your feet, especially during warm weather. The most carefully constructed shoes can leave heat with",
-          "supplementary": false,
-          "score": 118
-        },
-        {
-          "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
-          "link": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions/",
-          "source": "Dezeen",
-          "sourceId": "dezeen",
-          "publishedAt": "2026-12-23T09:30:00.000Z",
-          "summary": "Listening is growing in importance in the design world, says Begum Tomruk, industrial design director and creative director of audio brand Marantz. The post \"We are witnessing a cultural reawakening around listening\" say",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "not a club for insiders: how hong kong design centre opens design to everyone",
-          "link": "https://www.designboom.com/design/hong-kong-design-centre-opens-design-to-everyone-interview/",
-          "source": "designboom",
-          "sourceId": "designboom",
-          "publishedAt": "2026-12-23T09:30:24.000Z",
-          "summary": "from citywide activations to rent-free retail incubation, hong kong design centre bridges creative studios, global business, and the wider public. The post not a club for insiders: how hong kong design centre opens desig",
-          "supplementary": false,
-          "score": 109
-        },
-        {
-          "title": "Wallpaper’s rising style stars of 2027: Abra is behind some of fashion’s most fantastical footwear",
-          "link": "https://www.wallpaper.com/fashion-beauty/abra-abraham-ortuno-perez-rising-style-stars-2027",
-          "source": "Wallpaper*",
-          "sourceId": "wallpaper",
-          "publishedAt": "2026-12-23T08:00:00.000Z",
-          "summary": "Taken from the January issue of Wallpaper*, we select the rising fashion stars of 2027. First up, Abraham Ortuño Perez of Abra, whose playful designs are inspired by his sister Maria, Harajuku street style and Sylvanian ",
           "supplementary": false,
           "score": 109
         }
